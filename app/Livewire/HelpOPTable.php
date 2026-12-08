@@ -33,7 +33,7 @@ final class HelpOPTable extends PowerGridComponent
     {
         return HelpOP::query()
             ->with('player', fn ($query) => $query->select('uuid', 'username'))
-            ->selectRaw('nm_helpop.id, nm_helpop.requester, nm_helpop.message, nm_helpop.server, FROM_UNIXTIME(nm_helpop.time / 1000) as time');
+            ->selectRaw('nm_helpop.id, nm_helpop.requester, nm_helpop.message, nm_helpop.server, nm_helpop.time');
     }
 
     public function fields(): PowerGridFields
