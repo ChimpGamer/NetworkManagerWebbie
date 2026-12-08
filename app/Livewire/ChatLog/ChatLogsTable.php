@@ -38,7 +38,7 @@ class ChatLogsTable extends PowerGridComponent
     {
         return ChatLog::query()
             ->with(['creatorPlayer', 'trackedPlayer'])
-            ->selectRaw('nm_chatlogs.uuid, nm_chatlogs.creator, nm_chatlogs.tracked, nm_chatlogs.server, FROM_UNIXTIME(nm_chatlogs.time / 1000) as time');
+            ->selectRaw('nm_chatlogs.uuid, nm_chatlogs.creator, nm_chatlogs.tracked, nm_chatlogs.server, chatlogs.time');
     }
 
     public function relationSearch(): array
@@ -94,7 +94,7 @@ class ChatLogsTable extends PowerGridComponent
 
             Column::make('Time', 'time_formatted', 'time')
                 ->sortable()
-                ->searchableRaw('DATE_FORMAT(FROM_UNIXTIME(time/ 1000), "%Y-%m-%d") like ?'),
+                ->searchableRaw('DATE_FORMAT(time, "%Y-%m-%d") like ?'),
 
             Column::action('Action')
                 ->headerAttribute('text-center'),
