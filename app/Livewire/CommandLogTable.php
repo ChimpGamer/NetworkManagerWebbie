@@ -35,7 +35,7 @@ class CommandLogTable extends PowerGridComponent
     {
         return CommandLog::query()
             ->with('player', fn ($query) => $query->select('uuid', 'username'))
-            ->selectRaw('nm_command_log.uuid, nm_command_log.command, nm_command_log.server, FROM_UNIXTIME(nm_command_log.time / 1000) as time');
+            ->selectRaw('nm_command_log.uuid, nm_command_log.command, nm_command_log.server, nm_command_log.time');
     }
 
     public function relationSearch(): array
@@ -75,7 +75,7 @@ class CommandLogTable extends PowerGridComponent
 
             Column::make(__('command-log.table.columns.time'), 'time_formatted', 'time')
                 ->sortable()
-                ->searchableRaw('DATE_FORMAT(FROM_UNIXTIME(time/ 1000), "%Y-%m-%d %H:%i:%s") like ?'),
+                ->searchableRaw('DATE_FORMAT(time, "%Y-%m-%d %H:%i:%s") like ?'),
         ];
     }
 
