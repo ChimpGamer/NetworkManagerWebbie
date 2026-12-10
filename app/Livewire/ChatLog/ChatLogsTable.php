@@ -94,7 +94,7 @@ class ChatLogsTable extends PowerGridComponent
 
             Column::make('Time', 'time_formatted', 'time')
                 ->sortable()
-                ->searchableRaw('DATE_FORMAT(time, "%Y-%m-%d") like ?'),
+                ->searchable(),
 
             Column::action('Action')
                 ->headerAttribute('text-center'),

@@ -81,7 +81,7 @@ final class ChatTable extends PowerGridComponent
 
             Column::make('Time', 'time_formatted', 'time')
                 ->sortable()
-                ->searchableRaw('DATE_FORMAT(time, "%Y-%m-%d %H:%i:%s") like ?'),
+                ->searchable(),
         ];
     }
 
