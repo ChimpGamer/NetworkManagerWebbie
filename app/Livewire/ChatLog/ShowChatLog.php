@@ -34,7 +34,7 @@ class ShowChatLog extends Component
 
     public function render(): View|Application|Factory
     {
-        $timeMinus12H = Carbon::createFromTimestampMs($this->chatLog->time)->subHours(12)->getTimestampMs();
+        $timeMinus12H = $this->chatLog->time->subHours(12);
         $chatMessages = ChatMessage::join('players', 'chat.uuid', 'players.uuid')
             ->select('chat.uuid', 'chat.type', 'chat.message', 'chat.server', 'chat.time', 'players.username')
             ->where('chat.uuid', $this->chatLog->tracked)

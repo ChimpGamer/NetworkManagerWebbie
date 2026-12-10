@@ -38,7 +38,7 @@ class ChatLogsTable extends PowerGridComponent
     {
         return ChatLog::query()
             ->with(['creatorPlayer', 'trackedPlayer'])
-            ->selectRaw('nm_chatlogs.uuid, nm_chatlogs.creator, nm_chatlogs.tracked, nm_chatlogs.server, chatlogs.time');
+            ->selectRaw('nm_chatlogs.uuid, nm_chatlogs.creator, nm_chatlogs.tracked, nm_chatlogs.server, nm_chatlogs.time');
     }
 
     public function relationSearch(): array
@@ -70,7 +70,7 @@ class ChatLogsTable extends PowerGridComponent
                 return Blade::render('<x-player-link uuid="'.$model->tracked.'" username="'.$model->trackedPlayer->username.'" />');
             })
             ->add('server')
-            ->add('time_formatted', fn (ChatLog $model) => Carbon::parse($model->time, config('app.timezone', 'UTC'))->format('Y-m-d H:i:s'));
+            ->add('time_formatted', fn (ChatLog $model) => $model->time->format('Y-m-d H:i:s'));
     }
 
     public function columns(): array

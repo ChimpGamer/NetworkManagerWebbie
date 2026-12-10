@@ -57,7 +57,7 @@ final class ChatTable extends PowerGridComponent
             ->add('type_name', fn (ChatMessage $model) => $model->type->name())
             ->add('message')
             ->add('server')
-            ->add('time_formatted', fn (ChatMessage $model) => Carbon::createFromTimestampMs($model->time, config('app.timezone', 'UTC'))->format('Y-m-d H:i:s'));
+            ->add('time_formatted', fn (ChatMessage $model) => $model->time->format('Y-m-d H:i:s'));
     }
 
     public function columns(): array

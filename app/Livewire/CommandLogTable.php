@@ -55,7 +55,7 @@ class CommandLogTable extends PowerGridComponent
             })
             ->add('command')
             ->add('server')
-            ->add('time_formatted', fn (CommandLog $model) => Carbon::parse($model->time, config('app.timezone', 'UTC'))->format('Y-m-d H:i:s'));
+            ->add('time_formatted', fn (CommandLog $model) => $model->time->format('Y-m-d H:i:s'));
     }
 
     public function columns(): array
