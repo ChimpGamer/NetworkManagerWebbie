@@ -79,9 +79,4 @@ class ChatLog extends Model
     {
         return Player::getName($this->tracked);
     }
-
-    public function timeFormatted(): string
-    {
-        return TimeUtils::formatTimestamp($this->time);
-    }
 }
