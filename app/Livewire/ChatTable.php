@@ -92,6 +92,7 @@ final class ChatTable extends PowerGridComponent
                 ->filterRelation('player', 'username'),
             Filter::inputText('message'),
             Filter::inputText('server'),
+            Filter::datetimepicker('time_formatted', 'time'),
         ];
     }
 }

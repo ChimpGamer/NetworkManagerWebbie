@@ -86,16 +86,7 @@ class CommandLogTable extends PowerGridComponent
                 ->filterRelation('player', 'username'),
             Filter::inputText('command'),
             Filter::inputText('server'),
+            Filter::datetimepicker('time_formatted', 'time'),
         ];
     }
-
-    /*public function filters(): array
-    {
-        return [
-            Filter::datetimepicker('time_formatted', 'time')
-                ->params([
-                    'timezone' => config('app.timezone', 'UTC'),
-                ]),
-        ];
-    }*/
 }
