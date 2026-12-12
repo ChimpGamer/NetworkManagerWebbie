@@ -39,23 +39,11 @@ class CommandLog extends Model
         'command',
     ];
 
-    /**
-     * The attributes that should be cast.
-     *
-     * @var array
-     */
-    protected $casts = [
-
-    ];
-
-    /**
-     * The attributes that should be mutated to dates.
-     *
-     * @var array
-     */
-    protected $dates = [
-
-    ];
+    protected function casts(): array {
+        return [
+            'time' => 'datetime',
+        ];
+    }
 
     /**
      * Indicates if the model should be timestamped.

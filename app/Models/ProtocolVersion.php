@@ -56,6 +56,7 @@ enum ProtocolVersion: int
     case MINECRAFT_26_1 = 775;
     case MINECRAFT_26_2 = 776;
     case MINECRAFT_26_3 = 777;
+    case MINECRAFT_26_4 = 778;
     case SNAPSHOT = -1;
 
     public function name(): string
@@ -118,6 +119,7 @@ enum ProtocolVersion: int
             ProtocolVersion::MINECRAFT_26_1 => '26.1',
             ProtocolVersion::MINECRAFT_26_2 => '26.2',
             ProtocolVersion::MINECRAFT_26_3 => '26.3',
+            ProtocolVersion::MINECRAFT_26_4 => '26.4',
             default => 'snapshot'
         };
     }

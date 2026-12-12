@@ -47,23 +47,11 @@ class ChatLog extends Model
         'time',
     ];
 
-    /**
-     * The attributes that should be cast.
-     *
-     * @var array
-     */
-    protected $casts = [
-
-    ];
-
-    /**
-     * The attributes that should be mutated to dates.
-     *
-     * @var array
-     */
-    protected $dates = [
-
-    ];
+    protected function casts(): array {
+        return [
+            'time' => 'datetime',
+        ];
+    }
 
     /**
      * Indicates if the model should be timestamped.
@@ -90,10 +78,5 @@ class ChatLog extends Model
     public function trackedName(): string
     {
         return Player::getName($this->tracked);
-    }
-
-    public function timeFormatted(): string
-    {
-        return TimeUtils::formatTimestamp($this->time);
     }
 }

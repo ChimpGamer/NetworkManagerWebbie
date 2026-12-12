@@ -88,7 +88,7 @@ final class ChatWithReceiverTable extends PowerGridComponent
                 }
             })
             ->add('server')
-            ->add('time_formatted', fn (ChatMessage $model) => Carbon::createFromTimestampMs($model->time, config('app.timezone', 'UTC'))->format('Y-m-d H:i:s'));
+            ->add('time_formatted', fn (ChatMessage $model) => $model->time->format('Y-m-d H:i:s'));
     }
 
     public function columns(): array
@@ -116,7 +116,7 @@ final class ChatWithReceiverTable extends PowerGridComponent
 
             Column::make('Time', 'time_formatted', 'time')
                 ->sortable()
-                ->searchableRaw('DATE_FORMAT(FROM_UNIXTIME(time/ 1000), "%Y-%m-%d %H:%i:%s") like ?'),
+                ->searchable(),
         ];
     }
 

@@ -35,6 +35,12 @@ class Login extends Model
         'time',
     ];
 
+    protected function casts(): array {
+        return [
+            'time' => 'datetime',
+        ];
+    }
+
     /**
      * Indicates if the model should be timestamped.
      *
