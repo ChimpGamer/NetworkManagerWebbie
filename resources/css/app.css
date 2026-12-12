@@ -231,8 +231,3 @@
 [data-mdb-theme="dark"] .flatpickr-time {
     border-top: 1px solid #555;
 }
-
-/* Time input arrows */
-[data-mdb-theme="dark"] .flatpickr-time .numInputWrapper span {
-    border-color: rgba(255, 255, 255, 0.15);
-}
