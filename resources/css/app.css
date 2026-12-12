@@ -181,3 +181,58 @@
 [data-mdb-theme="dark"] .flatpickr-time .numInputWrapper span.arrowDown:after {
     border-top-color: var(--fp-text-muted);
 }
+
+/* Range selection */
+[data-mdb-theme="dark"] .flatpickr-day.inRange,
+[data-mdb-theme="dark"] .flatpickr-day.prevMonthDay.inRange,
+[data-mdb-theme="dark"] .flatpickr-day.nextMonthDay.inRange {
+    background: rgba(59, 113, 202, 0.20);
+    border-color: transparent;
+    color: #eeeeee;
+    box-shadow: none;
+}
+
+/* Range hover */
+[data-mdb-theme="dark"] .flatpickr-day.inRange:hover {
+    background: rgba(59, 113, 202, 0.35);
+    border-color: transparent;
+}
+
+/* Range start and end */
+[data-mdb-theme="dark"] .flatpickr-day.startRange,
+[data-mdb-theme="dark"] .flatpickr-day.endRange {
+    background: #3b71ca;
+    border-color: #3b71ca;
+    color: #fff;
+}
+
+/* Range middle days */
+[data-mdb-theme="dark"] .flatpickr-day.startRange.inRange,
+[data-mdb-theme="dark"] .flatpickr-day.endRange.inRange {
+    background: #3b71ca;
+    border-color: #3b71ca;
+    color: #fff;
+}
+
+/* Selected range days */
+[data-mdb-theme="dark"] .flatpickr-day.selected {
+    background: #3b71ca;
+    border-color: #3b71ca;
+    color: #fff;
+}
+
+/* Remove default light background from week rows */
+[data-mdb-theme="dark"] .flatpickr-days,
+[data-mdb-theme="dark"] .dayContainer {
+    background: #303030;
+}
+
+/* Time separator */
+[data-mdb-theme="dark"] .flatpickr-time {
+    border-top: 1px solid #555;
+}
+
+/* Time input arrows */
+[data-mdb-theme="dark"] .flatpickr-time .numInputWrapper span {
+    border-color: rgba(255, 255, 255, 0.15);
+}
