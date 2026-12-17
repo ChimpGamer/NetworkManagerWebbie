@@ -105,6 +105,7 @@ class ChatLogsTable extends PowerGridComponent
     {
         return [
             Filter::inputText('server'),
+            Filter::datetimepicker('time_formatted', 'time'),
         ];
     }
 

@@ -5,3 +5,229 @@
 .form-control:disabled, .form-control[readonly] {
     background-color: transparent !important;
 }
+
+/*  Flatpickr MDB CSS  */
+
+.flatpickr-calendar {
+    background: var(--flatpickr-bg);
+    border-color: var(--flatpickr-border);
+}
+
+.flatpickr-calendar .flatpickr-day {
+    color: var(--flatpickr-text);
+}
+
+[data-mdb-theme="light"] {
+    --flatpickr-bg: #fff;
+    --flatpickr-border: #dbdbdb;
+    --flatpickr-text: #393939;
+}
+
+[data-mdb-theme="dark"] {
+    --fp-bg: #303030;
+    --fp-bg-hover: #424242;
+    --fp-border: #555555;
+    --fp-text: #eeeeee;
+    --fp-text-muted: #a0a0a0;
+    --fp-accent: #3b71ca;
+    --fp-accent-hover: #5085dc;
+}
+
+/* Calendar container */
+[data-mdb-theme="dark"] .flatpickr-calendar {
+    background: var(--fp-bg);
+    border: 1px solid var(--fp-border);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, .35);
+    color: var(--fp-text);
+}
+
+/* Calendar arrow */
+[data-mdb-theme="dark"] .flatpickr-calendar.arrowTop:after {
+    border-bottom-color: var(--fp-bg);
+}
+
+[data-mdb-theme="dark"] .flatpickr-calendar.arrowTop:before {
+    border-bottom-color: var(--fp-border);
+}
+
+[data-mdb-theme="dark"] .flatpickr-calendar.arrowBottom:after {
+    border-top-color: var(--fp-bg);
+}
+
+[data-mdb-theme="dark"] .flatpickr-calendar.arrowBottom:before {
+    border-top-color: var(--fp-border);
+}
+
+/* Month header */
+[data-mdb-theme="dark"] .flatpickr-months,
+[data-mdb-theme="dark"] .flatpickr-months .flatpickr-month {
+    background: var(--fp-bg);
+    color: var(--fp-text);
+    fill: var(--fp-text);
+}
+
+[data-mdb-theme="dark"] .flatpickr-current-month,
+[data-mdb-theme="dark"] .flatpickr-current-month input.cur-year,
+[data-mdb-theme="dark"] .flatpickr-current-month .flatpickr-monthDropdown-months {
+    color: var(--fp-text);
+    fill: var(--fp-text);
+}
+
+[data-mdb-theme="dark"] .flatpickr-months .flatpickr-prev-month,
+[data-mdb-theme="dark"] .flatpickr-months .flatpickr-next-month {
+    color: var(--fp-text);
+    fill: var(--fp-text);
+}
+
+[data-mdb-theme="dark"] .flatpickr-months .flatpickr-prev-month svg,
+[data-mdb-theme="dark"] .flatpickr-months .flatpickr-next-month svg {
+    fill: var(--fp-text);
+}
+
+[data-mdb-theme="dark"] .flatpickr-months .flatpickr-prev-month:hover svg,
+[data-mdb-theme="dark"] .flatpickr-months .flatpickr-next-month:hover svg {
+    fill: var(--fp-accent);
+}
+
+/* Weekday names */
+[data-mdb-theme="dark"] .flatpickr-weekdays {
+    background: var(--fp-bg);
+}
+
+[data-mdb-theme="dark"] span.flatpickr-weekday {
+    background: var(--fp-bg);
+    color: var(--fp-text-muted);
+    font-weight: 600;
+}
+
+/* Days */
+[data-mdb-theme="dark"] .flatpickr-day {
+    color: var(--fp-text);
+    border-color: transparent;
+}
+
+[data-mdb-theme="dark"] .flatpickr-day:hover {
+    background: var(--fp-bg-hover);
+    border-color: var(--fp-bg-hover);
+}
+
+[data-mdb-theme="dark"] .flatpickr-day.today {
+    border-color: var(--fp-accent);
+}
+
+[data-mdb-theme="dark"] .flatpickr-day.today:hover {
+    background: var(--fp-bg-hover);
+    border-color: var(--fp-accent);
+}
+
+[data-mdb-theme="dark"] .flatpickr-day.selected,
+[data-mdb-theme="dark"] .flatpickr-day.startRange,
+[data-mdb-theme="dark"] .flatpickr-day.endRange {
+    background: var(--fp-accent);
+    border-color: var(--fp-accent);
+    color: #fff;
+}
+
+[data-mdb-theme="dark"] .flatpickr-day.selected:hover,
+[data-mdb-theme="dark"] .flatpickr-day.startRange:hover,
+[data-mdb-theme="dark"] .flatpickr-day.endRange:hover {
+    background: var(--fp-accent-hover);
+    border-color: var(--fp-accent-hover);
+}
+
+[data-mdb-theme="dark"] .flatpickr-day.prevMonthDay,
+[data-mdb-theme="dark"] .flatpickr-day.nextMonthDay {
+    color: #777;
+}
+
+[data-mdb-theme="dark"] .flatpickr-day.flatpickr-disabled,
+[data-mdb-theme="dark"] .flatpickr-day.flatpickr-disabled:hover {
+    color: #666;
+}
+
+/* Time picker */
+[data-mdb-theme="dark"] .flatpickr-time {
+    background: var(--fp-bg);
+    border-top: 1px solid var(--fp-border);
+}
+
+[data-mdb-theme="dark"] .flatpickr-time input,
+[data-mdb-theme="dark"] .flatpickr-time .flatpickr-am-pm {
+    color: var(--fp-text);
+    background: var(--fp-bg);
+    border: none;
+    font-weight: 500;
+}
+
+[data-mdb-theme="dark"] .flatpickr-time input:hover,
+[data-mdb-theme="dark"] .flatpickr-time .flatpickr-am-pm:hover {
+    background: var(--fp-bg-hover);
+}
+
+[data-mdb-theme="dark"] .flatpickr-time input:focus,
+[data-mdb-theme="dark"] .flatpickr-time .flatpickr-am-pm:focus {
+    outline: none;
+    background: var(--fp-bg-hover);
+}
+
+[data-mdb-theme="dark"] .flatpickr-time .flatpickr-time-separator {
+    color: var(--fp-text-muted);
+}
+
+[data-mdb-theme="dark"] .flatpickr-time .numInputWrapper span.arrowUp:after {
+    border-bottom-color: var(--fp-text-muted);
+}
+
+[data-mdb-theme="dark"] .flatpickr-time .numInputWrapper span.arrowDown:after {
+    border-top-color: var(--fp-text-muted);
+}
+
+/* Range selection */
+[data-mdb-theme="dark"] .flatpickr-day.inRange,
+[data-mdb-theme="dark"] .flatpickr-day.prevMonthDay.inRange,
+[data-mdb-theme="dark"] .flatpickr-day.nextMonthDay.inRange {
+    background: rgba(59, 113, 202, 0.20);
+    border-color: transparent;
+    color: #eeeeee;
+    box-shadow: none;
+}
+
+/* Range hover */
+[data-mdb-theme="dark"] .flatpickr-day.inRange:hover {
+    background: rgba(59, 113, 202, 0.35);
+    border-color: transparent;
+}
+
+/* Range start and end */
+[data-mdb-theme="dark"] .flatpickr-day.startRange,
+[data-mdb-theme="dark"] .flatpickr-day.endRange {
+    background: #3b71ca;
+    border-color: #3b71ca;
+    color: #fff;
+}
+
+/* Range middle days */
+[data-mdb-theme="dark"] .flatpickr-day.startRange.inRange,
+[data-mdb-theme="dark"] .flatpickr-day.endRange.inRange {
+    background: #3b71ca;
+    border-color: #3b71ca;
+    color: #fff;
+}
+
+/* Selected range days */
+[data-mdb-theme="dark"] .flatpickr-day.selected {
+    background: #3b71ca;
+    border-color: #3b71ca;
+    color: #fff;
+}
+
+/* Remove default light background from week rows */
+[data-mdb-theme="dark"] .flatpickr-days,
+[data-mdb-theme="dark"] .dayContainer {
+    background: #303030;
+}
+
+/* Time separator */
+[data-mdb-theme="dark"] .flatpickr-time {
+    border-top: 1px solid #555;
+}

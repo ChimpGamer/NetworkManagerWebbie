@@ -129,6 +129,7 @@ final class ChatWithReceiverTable extends PowerGridComponent
                 ->filterRelation('receiverPlayer', 'username'),
             Filter::inputText('message'),
             Filter::inputText('server'),
+            Filter::datetimepicker('time_formatted', 'time'),
         ];
     }
 }
